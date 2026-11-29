@@ -8,10 +8,10 @@
     "com.google.guava:guava": 1943808618,
     "com.google.j2objc:j2objc-annotations": 2003271689,
     "com.gradle:develocity-gradle-plugin": 795888808,
-    "io.arrow-kt:arrow-core": -1148035017,
-    "io.arrow-kt:arrow-fx-coroutines": 1738767504,
-    "io.arrow-kt:arrow-optics": -1196002082,
-    "io.arrow-kt:arrow-resilience": -237899223,
+    "io.arrow-kt:arrow-core": 254864826,
+    "io.arrow-kt:arrow-fx-coroutines": -76785709,
+    "io.arrow-kt:arrow-optics": 1403155617,
+    "io.arrow-kt:arrow-resilience": -1277965524,
     "io.ktor:ktor-server-core-jvm": -1360035852,
     "io.ktor:ktor-server-netty-jvm": -504871601,
     "io.ktor:ktor-server-test-host-jvm": 227808739,
@@ -57,42 +57,42 @@
     "com.typesafe:config": 163723576,
     "com.typesafe:config:jar:javadoc": 1309560691,
     "com.typesafe:config:jar:sources": 279947534,
-    "io.arrow-kt:arrow-annotations-jvm": -121276363,
-    "io.arrow-kt:arrow-annotations-jvm:jar:javadoc": 708212904,
-    "io.arrow-kt:arrow-annotations-jvm:jar:sources": 1016268872,
-    "io.arrow-kt:arrow-atomic-jvm": 222543452,
-    "io.arrow-kt:arrow-atomic-jvm:jar:javadoc": 1855649758,
-    "io.arrow-kt:arrow-atomic-jvm:jar:sources": -390887854,
-    "io.arrow-kt:arrow-autoclose-jvm": 385432446,
-    "io.arrow-kt:arrow-autoclose-jvm:jar:javadoc": 2136036226,
-    "io.arrow-kt:arrow-autoclose-jvm:jar:sources": -256091770,
-    "io.arrow-kt:arrow-core": 2114928443,
-    "io.arrow-kt:arrow-core-jvm": 1786147560,
-    "io.arrow-kt:arrow-core-jvm:jar:javadoc": 275656049,
-    "io.arrow-kt:arrow-core-jvm:jar:sources": -84518899,
-    "io.arrow-kt:arrow-core:jar:javadoc": 275656049,
-    "io.arrow-kt:arrow-core:jar:sources": 1070076088,
-    "io.arrow-kt:arrow-exception-utils-jvm": -332853522,
-    "io.arrow-kt:arrow-exception-utils-jvm:jar:javadoc": -595766383,
-    "io.arrow-kt:arrow-exception-utils-jvm:jar:sources": -1125694415,
-    "io.arrow-kt:arrow-fx-coroutines": -1658345461,
-    "io.arrow-kt:arrow-fx-coroutines-jvm": 1170890076,
-    "io.arrow-kt:arrow-fx-coroutines-jvm:jar:javadoc": 1910000697,
-    "io.arrow-kt:arrow-fx-coroutines-jvm:jar:sources": -715266552,
-    "io.arrow-kt:arrow-fx-coroutines:jar:javadoc": 1910000697,
-    "io.arrow-kt:arrow-fx-coroutines:jar:sources": 846868660,
-    "io.arrow-kt:arrow-optics": -288567676,
-    "io.arrow-kt:arrow-optics-jvm": 1321578531,
-    "io.arrow-kt:arrow-optics-jvm:jar:javadoc": 929895002,
-    "io.arrow-kt:arrow-optics-jvm:jar:sources": 1025101054,
-    "io.arrow-kt:arrow-optics:jar:javadoc": 929895002,
-    "io.arrow-kt:arrow-optics:jar:sources": 1025101054,
-    "io.arrow-kt:arrow-resilience": -197196599,
-    "io.arrow-kt:arrow-resilience-jvm": 197091065,
-    "io.arrow-kt:arrow-resilience-jvm:jar:javadoc": 1179152306,
-    "io.arrow-kt:arrow-resilience-jvm:jar:sources": -1011075653,
-    "io.arrow-kt:arrow-resilience:jar:javadoc": 1179152306,
-    "io.arrow-kt:arrow-resilience:jar:sources": -1011075653,
+    "io.arrow-kt:arrow-annotations-jvm": -1802200430,
+    "io.arrow-kt:arrow-annotations-jvm:jar:javadoc": -1057021811,
+    "io.arrow-kt:arrow-annotations-jvm:jar:sources": -39286645,
+    "io.arrow-kt:arrow-atomic-jvm": -1458380615,
+    "io.arrow-kt:arrow-atomic-jvm:jar:javadoc": 365099459,
+    "io.arrow-kt:arrow-atomic-jvm:jar:sources": -1446443371,
+    "io.arrow-kt:arrow-autoclose-jvm": 1911975142,
+    "io.arrow-kt:arrow-autoclose-jvm:jar:javadoc": -1427774036,
+    "io.arrow-kt:arrow-autoclose-jvm:jar:sources": -1311647287,
+    "io.arrow-kt:arrow-core": -883035793,
+    "io.arrow-kt:arrow-core-jvm": -874313827,
+    "io.arrow-kt:arrow-core-jvm:jar:javadoc": 1553015159,
+    "io.arrow-kt:arrow-core-jvm:jar:sources": -1140074416,
+    "io.arrow-kt:arrow-core:jar:javadoc": 1553015159,
+    "io.arrow-kt:arrow-core:jar:sources": 14520571,
+    "io.arrow-kt:arrow-exception-utils-jvm": -2013777589,
+    "io.arrow-kt:arrow-exception-utils-jvm:jar:javadoc": 1483137754,
+    "io.arrow-kt:arrow-exception-utils-jvm:jar:sources": 2113717364,
+    "io.arrow-kt:arrow-fx-coroutines": 1169974790,
+    "io.arrow-kt:arrow-fx-coroutines-jvm": 165271843,
+    "io.arrow-kt:arrow-fx-coroutines-jvm:jar:javadoc": 262700098,
+    "io.arrow-kt:arrow-fx-coroutines-jvm:jar:sources": -1770822069,
+    "io.arrow-kt:arrow-fx-coroutines:jar:javadoc": 262700098,
+    "io.arrow-kt:arrow-fx-coroutines:jar:sources": -208686857,
+    "io.arrow-kt:arrow-optics": -604739047,
+    "io.arrow-kt:arrow-optics-jvm": -2051359057,
+    "io.arrow-kt:arrow-optics-jvm:jar:javadoc": -301086743,
+    "io.arrow-kt:arrow-optics-jvm:jar:sources": -30454463,
+    "io.arrow-kt:arrow-optics:jar:javadoc": -301086743,
+    "io.arrow-kt:arrow-optics:jar:sources": -30454463,
+    "io.arrow-kt:arrow-resilience": 820829960,
+    "io.arrow-kt:arrow-resilience-jvm": -528243616,
+    "io.arrow-kt:arrow-resilience-jvm:jar:javadoc": -1278919235,
+    "io.arrow-kt:arrow-resilience-jvm:jar:sources": -2066631170,
+    "io.arrow-kt:arrow-resilience:jar:javadoc": -1278919235,
+    "io.arrow-kt:arrow-resilience:jar:sources": -2066631170,
     "io.ktor:ktor-client-apache5-jvm": 498520106,
     "io.ktor:ktor-client-apache5-jvm:jar:javadoc": -1926117759,
     "io.ktor:ktor-client-apache5-jvm:jar:sources": 662164443,
@@ -423,98 +423,98 @@
     "io.arrow-kt:arrow-annotations-jvm": {
       "shasums": {
         "jar": "6c9949a0e845cb08b7818275002cbc7604c727800b9cba2b510e8d15a06b4c51",
-        "javadoc": "c1f6d4c43805e8542c4ffd3ca9fb3b27908b9067b7f01ecd61d6554f0e71f9c9",
+        "javadoc": "e4753de9c5f08bceaf3a35144c9812b3b3810945a2e5c1761bcc1a48dc6ee8dd",
         "sources": "0edcce058ad65173264f73c8c331cf65f3dbcc8c4d73d4ffff13e8dd52894c54"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.arrow-kt:arrow-atomic-jvm": {
       "shasums": {
         "jar": "9605a129250898db4a8e1011fb6faab1f1ade1dea290dae467eae2e60289f755",
-        "javadoc": "5a834e22f2914d3d632924e6c89de48ce25ed14d74a1642cd88433e69377996e",
+        "javadoc": "927ef9155f28a4fac49bdd50dcbec68f173df7da27aee0ece0689d647e9a1d43",
         "sources": "1d1a7089d1028bc29b007a246b2e18c6318e023ac657fd45414f0e895b3abf51"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.arrow-kt:arrow-autoclose-jvm": {
       "shasums": {
         "jar": "65a17d5793bba9496b7bb0976836370b223826d55038bc91f37e7a434f7a2d17",
-        "javadoc": "3829ee393fa6d23da7f4e328d90c3485b449f7dcbb1e397fc79ea332c7244987",
+        "javadoc": "6d91a82ad18aaeedebbf5d74f20ed39a6446ad6c7662f5d6aadf2ea592566fb2",
         "sources": "9b7139c8b245afa194d5b2973089466955257dc666d7fca25b52128ade3e319e"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.arrow-kt:arrow-core": {
       "shasums": {
         "jar": "8c5fba808bbfefafc565b6bd46eff19ddf6746232292df920b04b56f243a0548",
-        "javadoc": "7d61a1248434509de6b2a6bc689f251f94284a1edd85c9a5a88e753d2108a3a2",
+        "javadoc": "c79be7864a43a3a5bd5c0cafd85c4430a4e8b11e5b4fe0b40cc2317f87810b22",
         "sources": "6da272b6dbcc1d4b1ad00d41905a69f3a3b36341314c1c5be6a5de97fa7a306b"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.arrow-kt:arrow-core-jvm": {
       "shasums": {
         "jar": "0723b35e5553aa5bfedd18e7652e0fe326dea8a4349eb9dd9066336480274f45",
-        "javadoc": "7d61a1248434509de6b2a6bc689f251f94284a1edd85c9a5a88e753d2108a3a2",
+        "javadoc": "c79be7864a43a3a5bd5c0cafd85c4430a4e8b11e5b4fe0b40cc2317f87810b22",
         "sources": "4737f6a1965d11e0d31a13489623ae3ba26c2f8b4050cf2ea8bb193fc3622422"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.arrow-kt:arrow-exception-utils-jvm": {
       "shasums": {
         "jar": "1a6604e1dbe1af48a743ed1923f4754b389933c9ef3ec8aad6b7543418196796",
-        "javadoc": "35798e5d17c000c29194323b725bc77e170cd53ead7fbea1dc2ef004a53f11e1",
+        "javadoc": "4909ec0409fddca60c0f71d230d0382729e61964f9728cda261d6f073d8ada21",
         "sources": "48a77aa5172e6d37db75cf4a0322d64501396f44c2a80b793d7bf643045bd4cb"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.arrow-kt:arrow-fx-coroutines": {
       "shasums": {
         "jar": "d5b9d072f345db1847493fdda1bd56c9fc449206ebd5b70e46bc31db0d83f4b3",
-        "javadoc": "9444b9635d474d4385890f5662d4b278206c08572de60fa1a81baf8ddb343a25",
+        "javadoc": "4dbcc4ef6a5b79592367c15f7d90c7677f7951e1673a3611fa5cd99933473f1f",
         "sources": "2abdfd58c546c9fe0e7df773c839a91588fcd09ef8cf84bf40c0c10884504348"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.arrow-kt:arrow-fx-coroutines-jvm": {
       "shasums": {
         "jar": "42dc337808b9d64fb75e0145517afb49e2ac083139d03f1117aff03e43d095d4",
-        "javadoc": "9444b9635d474d4385890f5662d4b278206c08572de60fa1a81baf8ddb343a25",
+        "javadoc": "4dbcc4ef6a5b79592367c15f7d90c7677f7951e1673a3611fa5cd99933473f1f",
         "sources": "7bb185a07c85fcc47bf6674a5be60a4e635c00fe67e04fcfcf2340b1f81bf913"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.arrow-kt:arrow-optics": {
       "shasums": {
         "jar": "b62b39fde791a0b40a1e7d2e68dcc875809dc7105e0c4cf8a7836f6d8021f2af",
-        "javadoc": "d10c28a07b1fe3da27eecca91e091ed5841c1fc3a1b164bbc1a31ca8857f308a",
+        "javadoc": "33ef314035f04149c5635bdb146518683da6b4522672dfebbfacba644715f144",
         "sources": "d0f647f6d59751b9877662d644d07e36111c66f0ab7a39ed17cfe8dcbe9df4a2"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.arrow-kt:arrow-optics-jvm": {
       "shasums": {
         "jar": "145bcf1608011500623ee91216dc4fb26c5bf5627d67463d4589bd1876c3050d",
-        "javadoc": "d10c28a07b1fe3da27eecca91e091ed5841c1fc3a1b164bbc1a31ca8857f308a",
+        "javadoc": "33ef314035f04149c5635bdb146518683da6b4522672dfebbfacba644715f144",
         "sources": "d0f647f6d59751b9877662d644d07e36111c66f0ab7a39ed17cfe8dcbe9df4a2"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.arrow-kt:arrow-resilience": {
       "shasums": {
         "jar": "6ca203be27b23b6f10981b34bb0d04b1710c23f8462db605f43bbb445e6e1a51",
-        "javadoc": "29a7e7fba2e07b9310b601d1a9cd8f0182ea7140e365316948fde989326e6f64",
+        "javadoc": "11eabab0f7010eff7a02d0c91c9e0cda8792c4f6bef840f8f758976d4188b6a2",
         "sources": "2f360df8215891d974c221cf1f325a8da1bb924f9ce0668d8d0ae92cfc9343c4"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.arrow-kt:arrow-resilience-jvm": {
       "shasums": {
         "jar": "5178f97ccf883c7ada45bdfa10a80d518b4f3b0bcced03a3b373185af9007ae8",
-        "javadoc": "29a7e7fba2e07b9310b601d1a9cd8f0182ea7140e365316948fde989326e6f64",
+        "javadoc": "11eabab0f7010eff7a02d0c91c9e0cda8792c4f6bef840f8f758976d4188b6a2",
         "sources": "2f360df8215891d974c221cf1f325a8da1bb924f9ce0668d8d0ae92cfc9343c4"
       },
-      "version": "2.3.0"
+      "version": "2.3.0.1"
     },
     "io.ktor:ktor-client-apache5-jvm": {
       "shasums": {
