@@ -185,7 +185,7 @@ catalogs:
       version: 3.0.1
     d3-chord:
       specifier: '3'
-      version: 3.0.1
+      version: 3.0.2
     d3-color:
       specifier: '3'
       version: 3.1.0
@@ -568,7 +568,7 @@ importers:
         version: 3.0.1
       d3-chord:
         specifier: 'catalog:'
-        version: 3.0.1
+        version: 3.0.2
       d3-color:
         specifier: 'catalog:'
         version: 3.1.0
@@ -3968,10 +3968,6 @@ packages:
 
   d3-brush@3.0.1:
     resolution: {integrity: sha512-L5Glqa/Gb7LU3ndIOMtA5mDzlJ0aXKp5ELP2X09ctWF23jO7+faIUVDbmaIi+D6k3EemXFWn1F3lkfguExoVhA==}
-    engines: {node: '>=12'}
-
-  d3-chord@3.0.1:
-    resolution: {integrity: sha512-VE5S6TNa+j8msksl7HwjxMHDM2yNK3XCkusIlpX5kwauBfXuyLAtNg9jCp/iHH61tgI4sb6R/EIMWCqEIdjT/g==}
     engines: {node: '>=12'}
 
   d3-chord@3.0.2:
@@ -9966,10 +9962,6 @@ snapshots:
       d3-interpolate: 3.0.1
       d3-selection: 3.0.0
       d3-transition: 3.0.1(d3-selection@3.0.0)
-
-  d3-chord@3.0.1:
-    dependencies:
-      d3-path: 3.1.0
 
   d3-chord@3.0.2:
     dependencies:
