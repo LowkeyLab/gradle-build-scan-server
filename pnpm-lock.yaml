@@ -47,7 +47,7 @@ catalogs:
       version: 1.0.2
     '@antv/g':
       specifier: ^6.1.28
-      version: 6.3.3
+      version: 6.3.4
     '@antv/g-camera-api':
       specifier: 2.0.45
       version: 2.0.45
@@ -445,7 +445,7 @@ importers:
         version: 1.0.2
       '@antv/g':
         specifier: 'catalog:'
-        version: 6.3.3
+        version: 6.3.4
       '@antv/g-camera-api':
         specifier: 'catalog:'
         version: 2.0.45
@@ -1064,8 +1064,8 @@ packages:
   '@antv/g6@5.1.1':
     resolution: {integrity: sha512-50bXxMUf4mChyOv4ePVeWZLwotih9VunKfp0a++Wofv/wCyY8fb9+CV2wouIBCOZnd5ydBRA4NNaX9yLJzqa2w==}
 
-  '@antv/g@6.3.3':
-    resolution: {integrity: sha512-Fs07ACQ7LqIpGFhL1wrVhdNbpsezL+vZKzKnKQj3dFzmEHu3S0sSumJtx2iCjy5shQPDWFu8vqSRdYrZdTVlGg==}
+  '@antv/g@6.3.4':
+    resolution: {integrity: sha512-GQYgmwUXIRqaM3QJTgq2wUiFlcuuE+3rx3JwxNZvqLBdmQ/BuhqAJutMlAUTDnJm3RAMOPTxfkPRV3Xu0u7mtw==}
 
   '@antv/graphlib@2.0.4':
     resolution: {integrity: sha512-zc/5oQlsdk42Z0ib1mGklwzhJ5vczLFiPa1v7DgJkTbgJ2YxRh9xdarf86zI49sKVJmgbweRpJs7Nu5bIiwv4w==}
@@ -7097,7 +7097,7 @@ snapshots:
 
   '@antv/component@2.1.12':
     dependencies:
-      '@antv/g': 6.3.3
+      '@antv/g': 6.3.4
       '@antv/scale': 0.4.16
       '@antv/util': 3.3.11
       svg-path-parser: 1.1.0
@@ -7243,7 +7243,7 @@ snapshots:
       '@antv/algorithm': 0.1.26
       '@antv/component': 2.1.12
       '@antv/event-emitter': 0.1.3
-      '@antv/g': 6.3.3
+      '@antv/g': 6.3.4
       '@antv/g-canvas': 2.2.3
       '@antv/g-plugin-dragndrop': 2.1.3
       '@antv/graphlib': 2.0.4
@@ -7252,9 +7252,9 @@ snapshots:
       '@antv/util': 3.3.11
       bubblesets-js: 2.3.4
 
-  '@antv/g@6.3.3':
+  '@antv/g@6.3.4':
     dependencies:
-      '@antv/g-lite': 2.7.2
+      '@antv/g-lite': 2.7.3
       '@antv/util': 3.3.11
       '@babel/runtime': 7.29.16
       gl-matrix: 3.4.4
