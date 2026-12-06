@@ -122,7 +122,7 @@ catalogs:
       version: 0.42.10
     '@babel/runtime':
       specifier: ^7.25.6
-      version: 7.29.16
+      version: 7.29.17
     '@eslint/js':
       specifier: ^10.0.0
       version: 10.0.1
@@ -514,7 +514,7 @@ importers:
         version: 4.3.9(graphql@16.14.2)(rxjs@7.8.2)
       '@babel/runtime':
         specifier: 'catalog:'
-        version: 7.29.16
+        version: 7.29.17
       '@observablehq/plot':
         specifier: 'catalog:'
         version: 0.6.19
@@ -1338,8 +1338,8 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  '@babel/runtime@7.29.16':
-    resolution: {integrity: sha512-LKBjGopxrQE0aFucNL69OyyyF143MOWUULEOftU3oCgyD35Sy84UUpVnt/sNvTb7ZmCyALSt7om+fojlW35zYQ==}
+  '@babel/runtime@7.29.17':
+    resolution: {integrity: sha512-CvlZdpED5dsu21yK0DfpXksJWt1zeW09lY49hp7P9cA5Qedx/QkwEs1PfluSJjijH9i94oT9LmtgGWlPY8ISzw==}
     engines: {node: '>=6.9.0'}
 
   '@babel/template@7.29.7':
@@ -7103,7 +7103,7 @@ snapshots:
     dependencies:
       '@antv/g-lite': 2.5.1
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       gl-matrix: 3.4.4
       tslib: 2.9.1
 
@@ -7112,21 +7112,21 @@ snapshots:
       '@antv/g-lite': 2.7.3
       '@antv/g-math': 3.1.0
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       gl-matrix: 3.4.4
       tslib: 2.9.1
 
   '@antv/g-dom-mutation-observer-api@2.0.42':
     dependencies:
       '@antv/g-lite': 2.5.1
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
 
   '@antv/g-lite@2.5.1':
     dependencies:
       '@antv/g-math': 3.0.1
       '@antv/util': 3.3.11
       '@antv/vendor': 1.0.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       eventemitter3: 5.0.4
       gl-matrix: 3.4.4
       tslib: 2.9.1
@@ -7136,7 +7136,7 @@ snapshots:
       '@antv/g-math': 3.1.0
       '@antv/util': 3.3.11
       '@antv/vendor': 1.0.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       eventemitter3: 5.0.4
       gl-matrix: 3.4.4
       tslib: 2.9.1
@@ -7144,14 +7144,14 @@ snapshots:
   '@antv/g-math@3.0.1':
     dependencies:
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       gl-matrix: 3.4.4
       tslib: 2.9.1
 
   '@antv/g-math@3.1.0':
     dependencies:
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       gl-matrix: 3.4.4
       tslib: 2.9.1
 
@@ -7160,7 +7160,7 @@ snapshots:
       '@antv/g-lite': 2.5.1
       '@antv/g-math': 3.0.1
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       tslib: 2.9.1
 
   '@antv/g-plugin-canvas-picker@2.3.1':
@@ -7170,7 +7170,7 @@ snapshots:
       '@antv/g-plugin-canvas-path-generator': 2.1.26
       '@antv/g-plugin-canvas-renderer': 2.5.1
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       gl-matrix: 3.4.4
       tslib: 2.9.1
 
@@ -7181,28 +7181,28 @@ snapshots:
       '@antv/g-plugin-canvas-path-generator': 2.1.26
       '@antv/g-plugin-image-loader': 2.3.1
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       gl-matrix: 3.4.4
       tslib: 2.9.1
 
   '@antv/g-plugin-dom-interaction@2.1.31':
     dependencies:
       '@antv/g-lite': 2.5.1
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       tslib: 2.9.1
 
   '@antv/g-plugin-dragndrop@2.1.4':
     dependencies:
       '@antv/g-lite': 2.7.3
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       tslib: 2.9.1
 
   '@antv/g-plugin-html-renderer@2.3.1':
     dependencies:
       '@antv/g-lite': 2.5.1
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       gl-matrix: 3.4.4
       tslib: 2.9.1
 
@@ -7210,7 +7210,7 @@ snapshots:
     dependencies:
       '@antv/g-lite': 2.5.1
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       gl-matrix: 3.4.4
       tslib: 2.9.1
 
@@ -7218,7 +7218,7 @@ snapshots:
     dependencies:
       '@antv/g-lite': 2.5.1
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       tslib: 2.9.1
 
   '@antv/g6@5.1.1':
@@ -7239,7 +7239,7 @@ snapshots:
     dependencies:
       '@antv/g-lite': 2.7.3
       '@antv/util': 3.3.11
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       gl-matrix: 3.4.4
       html2canvas: 1.4.1
 
@@ -7685,7 +7685,7 @@ snapshots:
     dependencies:
       '@babel/types': 7.29.11
 
-  '@babel/runtime@7.29.16': {}
+  '@babel/runtime@7.29.17': {}
 
   '@babel/template@7.29.7':
     dependencies:
