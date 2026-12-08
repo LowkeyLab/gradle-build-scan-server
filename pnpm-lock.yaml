@@ -194,7 +194,7 @@ catalogs:
       version: 4.0.3
     d3-delaunay:
       specifier: '6'
-      version: 6.0.4
+      version: 6.0.6
     d3-dispatch:
       specifier: '3'
       version: 3.0.1
@@ -577,7 +577,7 @@ importers:
         version: 4.0.3
       d3-delaunay:
         specifier: 'catalog:'
-        version: 6.0.4
+        version: 6.0.6
       d3-dispatch:
         specifier: 'catalog:'
         version: 3.0.1
@@ -3881,10 +3881,6 @@ packages:
 
   d3-contour@4.0.3:
     resolution: {integrity: sha512-5DYURc8KwXPOhSUBblU0P9rVcArsSPxPOxsfO0Eud0s28oU0sB2e80aRHRL9AZW3usT8ikFKyIHpHHLNWLdRVA==}
-    engines: {node: '>=12'}
-
-  d3-delaunay@6.0.4:
-    resolution: {integrity: sha512-mdjtIZ1XLAM8bm/hx3WwjfHt6Sggek7qH043O8KEjDXN40xi3vx/6pYSVTwLjEgiXQTbvaouWKynLBiUZ6SK6A==}
     engines: {node: '>=12'}
 
   d3-delaunay@6.0.6:
@@ -9816,10 +9812,6 @@ snapshots:
   d3-contour@4.0.3:
     dependencies:
       d3-array: 3.2.5
-
-  d3-delaunay@6.0.4:
-    dependencies:
-      delaunator: 5.1.0
 
   d3-delaunay@6.0.6:
     dependencies:
